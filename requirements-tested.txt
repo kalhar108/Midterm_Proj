@@ -1,0 +1,8 @@
+# Direct dependency versions verified during package preparation.
+# Use this instead of requirements.txt to reproduce those direct versions.
+fastapi==0.141.1
+uvicorn==0.52.1
+httpx==0.28.1
+pydantic==2.13.4
+starlette==1.6.0
+claude-agent-sdk==0.2.190

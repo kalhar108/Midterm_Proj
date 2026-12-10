@@ -1,0 +1,18 @@
+services:
+  pulse:
+    build: .
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file: .env
+    environment:
+      DB_PATH: /app/data/pulse.db
+    volumes:
+      - pulse-data:/app/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+volumes:
+  pulse-data:
