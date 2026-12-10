@@ -3,6 +3,8 @@
 **CMPE 297 · End-to-end project**  
 An inbox, durable timers, persistent memory, explicit permissions, and a local outbox around the Claude Agent SDK. Includes an offline demonstration provider, browser dashboard, REST API, tests, Docker deployment, and a video walkthrough guide.
 
+## Video: https://youtu.be/Dl2dVNsV6F8?is=6e4XM-0mHevTatTQ
+
 ## Start here
 
 1. Run the offline version below to verify the complete harness without credentials.
